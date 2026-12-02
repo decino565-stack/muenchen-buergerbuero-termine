@@ -71,10 +71,9 @@ def get_appointments_for_date(
 
 if __name__ == "__main__":
     start_date = datetime.now().date()
-    end_date = start_date + timedelta(weeks=26)
-
+    end_date = start_date + timedelta(weeks=4)
     result = {}
-    for service in Services:
+    for service in [Services.NOTFALL_HILFE_AUFENTHALTSTITEL_BESCHAEFTIGTE_ANGEHOERIGE]:
         print(f"Gather information for service {service}...")
         result[service.name] = {}
 
