@@ -49,6 +49,9 @@ def get_available_dates(
         "serviceCount": "1",
     }
     response = requests.request("GET", url, params=params)
+    print("HTTP status:", response.status_code)
+    print("Content type:", response.headers.get("Content-Type"))
+    response.raise_for_status()
     return response.json()
 
 
